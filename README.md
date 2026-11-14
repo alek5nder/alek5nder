@@ -7,7 +7,7 @@ Currently @ Forum TFI
 <br>
 Building digital tools that optimise processes and connect classic with modern tech.  
 Curious about well-designed systems, low-code and pragmatic AI.  
-Team & solo friendly. Automating the boring stuff — by default.
+Team & solo friendly. Automating the boring stuff - by default.
 </span>
 
 
