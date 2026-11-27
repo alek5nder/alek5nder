@@ -2,7 +2,7 @@
 
 <span style="font-size:1.3em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>💡 About Me</b></span>  
 <span style="font-size:1.13em; font-family:Segoe UI, Roboto, Arial, sans-serif;">
-Computer Science & Econometrics student @ AGH University, <b>3rd year</b>  
+<b> Graduated </b> in Computer Science & Econometrics @ AGH University
 Currently @ Forum TFI
 <br>
 Building digital tools that optimise processes and connect classic with modern tech.  
