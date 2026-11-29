@@ -1,5 +1,6 @@
-# 👋 alek5nder
+# alek5nder
 
+Data Analytics | Power Platform | Business Process Automation
 <span style="font-size:1.3em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>💡 About Me</b></span>  
 <span style="font-size:1.13em; font-family:Segoe UI, Roboto, Arial, sans-serif;">
 <b> Graduated </b> in Computer Science & Econometrics @ AGH University
@@ -43,8 +44,12 @@ Team & solo friendly. Automating the boring stuff - by default.
 <summary style="font-size:1.18em; font-family:Segoe UI, Roboto, Arial, sans-serif; font-weight:bold;">🚀 My Journey</summary>
 <br>
 <ul style="font-size:1.04em; font-family:Segoe UI, Roboto, Arial, sans-serif; line-height:1.55;">
+   <li>
+    <b>🏦 Forum TFI (2024–2026):</b><br>
+    Power platform developing, Azure Cloud integration, business process architect, reporting and digitalazing.
+  </li>
   <li>
-    <b>🏦 Alior Bank (2024–present):</b><br>
+    <b>🏦 Alior Bank (2024–2026):</b><br>
     Power Apps, Power Automate, VBA, Teradata/Oracle SQL, reporting, automation.
   </li>
   <li>
