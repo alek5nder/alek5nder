@@ -1,6 +1,7 @@
 # alek5nder
 
-Data Analytics | Power Platform | Business Process Automation
+Data Analytics | Power Platform | Business Process Automation | Freelance Web Dev
+
 <span style="font-size:1.3em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>💡 About Me</b></span>  
 <span style="font-size:1.13em; font-family:Segoe UI, Roboto, Arial, sans-serif;">
 <b> Graduated </b> in Computer Science & Econometrics @ AGH University
@@ -8,7 +9,8 @@ Currently @ Forum TFI
 <br>
 Building digital tools that optimise processes and connect classic with modern tech.  
 Curious about well-designed systems, low-code and pragmatic AI.  
-Team & solo friendly. Automating the boring stuff - by default.
+On the side, I freelance by building clean, lightweight websites for businesses.  
+Team & solo friendly.
 </span>
 
 
@@ -17,6 +19,15 @@ Team & solo friendly. Automating the boring stuff - by default.
 <span style="font-size:1.18em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>🌐 Find Me</b></span>  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alek5nder)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ajasinkI@gmail.com)
+
+---
+
+<span style="font-size:1.18em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>🖥️ Freelance Web Development</b></span>  
+<span style="font-size:1.08em; font-family:Segoe UI, Roboto, Arial, sans-serif;">
+</span>
+
+* 🌐 [forlegal.pl](https://forlegal.pl)
+* 🌐 [capstone.com.pl](https://capstone.com.pl)
 
 ---
 
@@ -62,8 +73,8 @@ Team & solo friendly. Automating the boring stuff - by default.
       <li>End-to-end ML Bank platform: <a href="https://github.com/alek5nder/mlops-credit-scoring-platform">Credit Scoring Platform (MLops)</a></li>
       <li>AI automatization: <a href="https://github.com/alek5nder/gmail-assistant-python">GMAIL assistant in Python & Perplexity</a></li>
       <li>.NET web apps: <a href="https://github.com/alek5nder/sentiment-analys-web-App-.net">RNN Web App</a>, <a href="https://github.com/alek5nder/bank-app-csharp">Bank App</a> </li>
-      <li>Power BI dashboards: <a href=https://github.com/alek5nder/churn-analysis-machine-learning>Churn Analysis</a> and <a href="https://github.com/alek5nder/spotify-streams-power-bi">Spotify Streams Analysis</li>
-        <li>Machine Learning: <a href="https://github.com/alek5nder/nba-analysis-ml-with-R"> NBA Analysis</a>, <a href=https://github.com/alek5nder/churn-analysis-machine-learning>Churn Analyst</a>, <a href="https://github.com/alek5nder/chicago-crime-analys-ml-r">Chicago Crime Analysis </a> </li>
+      <li>Power BI dashboards: <a href="https://github.com/alek5nder/churn-analysis-machine-learning">Churn Analysis</a> and <a href="https://github.com/alek5nder/spotify-streams-power-bi">Spotify Streams Analysis</a></li>
+        <li>Machine Learning: <a href="https://github.com/alek5nder/nba-analysis-ml-with-R"> NBA Analysis</a>, <a href="https://github.com/alek5nder/churn-analysis-machine-learning">Churn Analyst</a>, <a href="https://github.com/alek5nder/chicago-crime-analys-ml-r">Chicago Crime Analysis </a> </li>
      <li>PC-HUB.pl blog (2018–2021): PC hardware news, content & backend</li>
       
       
