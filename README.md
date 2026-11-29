@@ -1,6 +1,6 @@
 # alek5nder
 
-Data Analytics | Power Platform | Business Process Automation | Freelance Web Dev
+Power Platform | Business Process Automation | Freelance Web Dev
 
 <span style="font-size:1.3em; font-family:Segoe UI, Roboto, Arial, sans-serif;"><b>💡 About Me</b></span>  
 <span style="font-size:1.13em; font-family:Segoe UI, Roboto, Arial, sans-serif;">
